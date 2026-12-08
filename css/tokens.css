@@ -1,3 +1,10 @@
 :root{
-    --bg: #F4F3EF
+    /*typography*/
+    --primary-text: ;
+
+    /*background*/
+    --primary-background: #F4F3EF;
+
+    /*accent colors*/
+    --line-color: rgba(20, 20, 19, 0.15);
 }
