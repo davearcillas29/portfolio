@@ -2,10 +2,12 @@ header{
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
-    border-bottom: 1px solid var(--line-color);
-    padding: 7px 5px;
+    border-bottom: 1px solid var(--gray-accent);
+    padding: 7px 15px;
+    font-size: 1rem;
+    text-transform: uppercase;
+    font-weight: 500;
 }
 
-a{
-    text-decoration: none;
-}
+
+

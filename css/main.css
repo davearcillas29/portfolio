@@ -8,3 +8,14 @@
     margin: 0;
     padding: 0;
 }
+
+html, body{
+    font-family: var(--primary-font);
+    color: var(--primary-text-color);
+    background-color: var(--primary-background);
+}
+
+a{
+    text-decoration: none;
+    color: var(--primary-text-color);
+}

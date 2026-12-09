@@ -1,10 +1,16 @@
 :root{
     /*typography*/
-    --primary-text: ;
+    --primary-font: 'IBM Plex Mono';
+    --secondary-font: 'Newsreader';
+    --tertiary-font: 'Space Grotesk';
 
     /*background*/
     --primary-background: #F4F3EF;
 
     /*accent colors*/
-    --line-color: rgba(20, 20, 19, 0.15);
+    --gray-accent: rgba(20, 20, 19, 0.15);
+    --orange-accent: #D9381E;
+
+    /*font*/
+    --primary-text-color: #000000;
 }
