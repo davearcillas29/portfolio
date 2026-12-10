@@ -1,7 +1,8 @@
 @import 'tokens.css';
-@import 'header.css';
-@import 'nav.css';
-@import 'theme-button.css';
+@import '../css/header/header.css';
+@import '../css/header/nav.css';
+@import '../css/header/theme-button.css';
+@import '../css/profile/pic-container.css';
 
 *{
     box-sizing: border-box;
@@ -13,11 +14,14 @@ html, body{
     font-family: var(--primary-font);
     color: var(--primary-text-color);
     background-color: var(--primary-background);
+    min-height: 100dvh;
+    transition: background-color 0.8s var(--ease-out-expo), color  0.8s var(--ease-out-expo);
 }
 
 a{
     text-decoration: none;
     color: var(--primary-text-color);
+    transition: color  0.8s var(--ease-out-expo);
 }
 
 ul{

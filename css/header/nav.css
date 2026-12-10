@@ -16,7 +16,7 @@ nav ul a::before{
     background-color: var(--orange-accent);
     width: 0;
     height: 3px;
-    bottom: 4px;
+    bottom: 6px;
     left: 0;
     transition: width 0.5s var(--ease-out-expo);
 }

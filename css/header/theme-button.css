@@ -1,14 +1,18 @@
 .theme{
     justify-self: end;
     border-radius: 50%;
+    width: 38px;
+    height: 38px;
     padding: 6px;
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    border: 1px solid var(--black-accent);
+    border: 1px solid var(--primary-text-color);
     background-color: var(--primary-background);
     position: relative;
     display: inline-flex;
+    color: var(--primary-text-color);
+    transition: background-color 0.8s var(--ease-out-expo), color 0.8s var(--ease-out-expo), border-color 0.8s var(--ease-out-expo);
 }
 
 @property --angle{
@@ -34,4 +38,30 @@
 
 .theme:is(:hover, :focus-visible)::before{
     --angle: 360deg;
+}
+
+/*Animation*/
+.theme svg{
+    position: absolute;
+    transition: opacity 0.4s var(--ease-out-expo), transform 0.5s var(--ease-out-expo);
+}
+
+.theme .moon{
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+}
+
+.theme .sun{
+    opacity: 0;
+    transform: rotate(-90deg) scale(0.5);
+}
+
+html.dark-theme .theme .moon{
+    opacity: 0;
+    transform: rotate(90deg) scale(0.5);
+}
+
+html.dark-theme .theme .sun{
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
 }

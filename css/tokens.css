@@ -19,3 +19,16 @@
     /*animation*/
     --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
+
+/*Dark Theme*/
+html.dark-theme{
+    /*background*/
+    --primary-background: #232220;
+
+    /*accent colors*/
+    --gray-accent: rgba(242, 240, 234, .15);
+    --black-accent: #FFFFFF;
+
+    /*Text Color*/
+    --primary-text-color: #F4F3EF;
+}
