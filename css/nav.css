@@ -1,4 +1,26 @@
-nav{
+nav ul{
     display: flex;
-    gap: 3rem;
+    flex-direction: row;
+    gap: clamp(1rem, 3.5vw, 3rem);
+}
+
+nav ul a{
+    position: relative;
+    display: inline-block;
+    padding-block: 8px;
+}
+
+nav ul a::before{
+    content: '';
+    position: absolute;
+    background-color: var(--orange-accent);
+    width: 0;
+    height: 3px;
+    bottom: 4px;
+    left: 0;
+    transition: width 0.5s var(--ease-out-expo);
+}
+
+nav ul a:is(:hover, :focus-visible)::before{
+    width: 100%;
 }

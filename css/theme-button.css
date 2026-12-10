@@ -1,10 +1,37 @@
 .theme{
     justify-self: end;
     border-radius: 50%;
-    padding: 4px;
+    padding: 6px;
     align-items: center;
     justify-content: center;
-    border: 1px solid var(--orange-accent);
-    background-color: transparent;
+    cursor: pointer;
+    border: 1px solid var(--black-accent);
+    background-color: var(--primary-background);
+    position: relative;
+    display: inline-flex;
 }
 
+@property --angle{
+    syntax: '<angle>';
+    initial-value: 0deg;
+    inherits: false;
+}
+
+.theme::before{
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: 50%;
+    padding: 3px;
+    background: conic-gradient(var(--orange-accent) var(--angle),transparent 0);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    mask-composite: exclude;
+    transition: --angle 0.5s var(--ease-out-expo);
+    pointer-events: none;
+}
+
+.theme:is(:hover, :focus-visible)::before{
+    --angle: 360deg;
+}

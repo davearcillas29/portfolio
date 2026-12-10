@@ -1,8 +1,8 @@
 :root{
     /*typography*/
-    --primary-font: 'IBM Plex Mono';
-    --secondary-font: 'Newsreader';
-    --tertiary-font: 'Space Grotesk';
+    --primary-font: 'IBM Plex Mono', monospace;
+    --secondary-font: 'Newsreader', serif;
+    --tertiary-font: 'Space Grotesk', sans-serif;
 
     /*background*/
     --primary-background: #F4F3EF;
@@ -10,7 +10,12 @@
     /*accent colors*/
     --gray-accent: rgba(20, 20, 19, 0.15);
     --orange-accent: #D9381E;
+    --black-accent: #000000;
 
     /*font*/
     --primary-text-color: #000000;
+    --orange-text: #C83219;
+
+    /*animation*/
+    --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
