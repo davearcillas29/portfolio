@@ -1,4 +1,14 @@
+.profile{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 30px 40px;
+    min-height: 90vh;
+    gap: 50px;
+}
+
 .pic-container{
+    flex-shrink: 0;
 }
 
 .pic-container .grad-pic{

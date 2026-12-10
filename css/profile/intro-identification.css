@@ -1,0 +1,12 @@
+.intro-identification{
+    padding-bottom: 7rem;
+}
+
+.intro-identification > h1{
+    font-family: var(--tertiary-font);
+    letter-spacing: 0.3rem;
+}
+
+.seniority-level{
+    color: var(--orange-text);
+}

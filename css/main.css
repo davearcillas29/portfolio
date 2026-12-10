@@ -3,6 +3,7 @@
 @import '../css/header/nav.css';
 @import '../css/header/theme-button.css';
 @import '../css/profile/pic-container.css';
+@import '../css/profile/intro-identification.css';
 
 *{
     box-sizing: border-box;
