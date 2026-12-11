@@ -1,19 +1,13 @@
-.profile{
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    padding: 30px 40px;
-    min-height: 90vh;
-    gap: 50px;
-}
-
 .pic-container{
+    width: clamp(200px, 28vw, 350px);
     flex-shrink: 0;
 }
 
 .pic-container .grad-pic{
-    width: 350px;
-    height: 350px;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
     border-radius: 50%;
     object-fit: cover;
     object-position: center top;

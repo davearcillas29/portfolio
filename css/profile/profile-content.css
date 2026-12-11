@@ -1,0 +1,12 @@
+.profile-content{
+    display: flex;
+    flex-direction: column;
+    gap: clamp(1.25rem, 3vw, 2rem);
+}
+
+.profile-content .profile-self-description{
+    max-width: 68ch;
+    font-size: clamp(0.9375rem, 1.6vw, 1.0625rem);
+    line-height: 1.7;
+    font-family: var(--secondary-font);
+}

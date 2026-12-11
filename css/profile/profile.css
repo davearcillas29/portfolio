@@ -1,0 +1,27 @@
+.profile{
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(1.5rem, 5vw, 4rem);
+    padding: clamp(1.5rem, 5vw, 3rem) clamp(1rem, 4vw, 2.5rem);
+    min-height: 90dvh;
+    max-width: 80rem;
+    margin-inline: auto;
+}
+
+@media (max-width: 768px){
+    .profile{
+        grid-template-columns: 1fr;
+        justify-items: center;
+        min-height: auto;
+    }
+
+    .profile-content{
+        width: 100%;
+        text-align: center;
+    }
+
+    .profile-content .profile-self-description{
+        margin-inline: auto;
+    }
+}

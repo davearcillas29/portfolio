@@ -3,6 +3,8 @@
 @import '../css/header/nav.css';
 @import '../css/header/theme-button.css';
 @import '../css/profile/pic-container.css';
+@import '../css/profile/profile-content.css';
+@import '../css/profile/profile.css';
 @import '../css/profile/intro-identification.css';
 
 *{
