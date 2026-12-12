@@ -6,6 +6,7 @@
 @import '../css/profile/profile-content.css';
 @import '../css/profile/profile.css';
 @import '../css/profile/intro-identification.css';
+@import '../css/profile/profile-actions.css';
 
 *{
     box-sizing: border-box;

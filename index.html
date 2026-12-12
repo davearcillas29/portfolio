@@ -10,6 +10,13 @@
     <meta property="og:url" content="https://christiandavearcillas.dev">
     <meta property="og:image" content="https://christiandavearcillas.dev">
     <title>Christian Dave Arcillas - Portfolio</title>
+    <!--Script to prevent that white flash for users who prefers dark mode-->
+    <script>
+        if(localStorage.getItem('theme') === 'dark'){
+            document.documentElement.classList.add('dark-theme');
+        }
+    </script>
+    <!--CSS Links-->
     <link rel="stylesheet" href="css/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,9 +28,9 @@
 
             <nav aria-label="navigation section">
                 <ul>
-                    <li><a href="">Skills</a></li>
-                    <li><a href="">Project</a></li>
-                    <li><a href="">Contact</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
 
@@ -52,6 +59,12 @@
                 </div>
 
                 <p class="profile-self-description">I develop full-stack web apps with HTML, CSS, JavaScript, and PHP, and I build AI automations that take repetitive tasks off people's plates. Alongside my development work, I'm studying cybersecurity so I can write safer code from day one. My focus is creating practical, reliable tools that make day-to-day work easier for teams.</p>
+
+                <div class="profile-actions">
+                    <a href="#projects" class="profile-projects-btn">projects</a>
+
+                    <a href="assets/Resume.pdf" class="profile-resume-btn" target="_blank" rel="noopener noreferrer" aria-label="Resume">résumé</a>
+                </div>
             </div>
         </section>
     </main>

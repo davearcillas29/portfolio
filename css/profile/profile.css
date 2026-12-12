@@ -24,4 +24,8 @@
     .profile-content .profile-self-description{
         margin-inline: auto;
     }
+
+    .profile-actions{
+        justify-content: center;
+    }
 }

@@ -1,0 +1,90 @@
+.profile-actions{
+    display: flex;
+    flex-wrap: wrap;
+    gap: clamp(0.75rem, 1.5vw, 1rem);
+}
+
+.profile-actions a{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 2.75rem;
+    text-transform: uppercase;
+    padding: 0.5rem clamp(1.25rem, 3vw, 1.75rem);
+    border-radius: 5px;
+    font-size: clamp(0.875rem, 2vw, 1rem);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    line-height: 1;
+}
+
+.profile-projects-btn{
+    border: 1px solid var(--darker-orange-accent);
+    background-color: var(--darker-orange-accent);
+    color: var(--white-accent);
+    position: relative;
+    transition: background-color 0.8s var(--ease-out-expo), color 0.8s var(--ease-out-expo), border-color 0.8s var(--ease-out-expo);
+}
+
+.profile-projects-btn:hover{
+    border: 1px solid var(--black-accent);
+    background-color: transparent;
+    color: var(--primary-text-color);
+}
+
+@property --angle{
+    syntax: '<angle>';
+    initial-value: 0deg;
+    inherits: false;
+}
+
+.profile-projects-btn::before{
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: 5px;
+    padding: 3px;
+    background-image: conic-gradient(var(--darker-orange-accent) var(--angle), transparent 0);
+    -webkit-mask: linear-gradient(#000 0 0 ) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0 ) content-box, linear-gradient(#000 0 0);
+    mask-composite: exclude;
+    transition: --angle 0.8s var(--ease-out-expo);
+    pointer-events: none;
+}
+
+.profile-projects-btn:is(:hover, :focus-visible)::before{
+    --angle: 361deg;
+}
+
+.profile-resume-btn{
+    border: 1px solid var(--black-accent);
+    transition: background-color 0.8s var(--ease-out-expo), color 0.8s var(--ease-out-expo), border-color 0.8s var(--ease-out-expo);
+    position: relative;
+}
+
+.profile-resume-btn:hover{
+    border: 1px solid var(--darker-orange-accent);
+    background-color: var(--darker-orange-accent);
+    color: var(--white-accent);
+}
+
+.profile-resume-btn::before{
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: 5px;
+    padding: 3px;
+    background-image: conic-gradient(var(--black-accent) var(--angle), transparent 0);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    mask-composite: exclude;
+    transition: --angle 0.8s var(--ease-out-expo);
+    pointer-events: none;
+}
+
+.profile-resume-btn:is(:hover, :focus-visible)::before{
+    --angle: 360deg;
+}

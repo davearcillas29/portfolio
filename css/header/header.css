@@ -31,5 +31,17 @@ header{
         grid-row: 2;
         justify-self: center;
     }
+
+    nav ul{
+        gap: 1.5rem;
+    }
+
+    nav ul a{
+        padding-block: 12px;
+    }
+
+    nav ul a::before{
+        bottom: 10px;
+    }
 }
 
