@@ -22,7 +22,7 @@
 .profile-projects-btn{
     border: 1px solid var(--darker-orange-accent);
     background-color: var(--darker-orange-accent);
-    color: var(--white-accent);
+    color: var(--permanent-white-accent);
     position: relative;
     transition: background-color 0.8s var(--ease-out-expo), color 0.8s var(--ease-out-expo), border-color 0.8s var(--ease-out-expo);
 }
@@ -31,31 +31,6 @@
     border: 1px solid var(--black-accent);
     background-color: transparent;
     color: var(--primary-text-color);
-}
-
-@property --angle{
-    syntax: '<angle>';
-    initial-value: 0deg;
-    inherits: false;
-}
-
-.profile-projects-btn::before{
-    content: '';
-    position: absolute;
-    inset: -2px;
-    border-radius: 5px;
-    padding: 3px;
-    background-image: conic-gradient(var(--darker-orange-accent) var(--angle), transparent 0);
-    -webkit-mask: linear-gradient(#000 0 0 ) content-box, linear-gradient(#000 0 0);
-    -webkit-mask-composite: xor;
-    mask: linear-gradient(#000 0 0 ) content-box, linear-gradient(#000 0 0);
-    mask-composite: exclude;
-    transition: --angle 0.8s var(--ease-out-expo);
-    pointer-events: none;
-}
-
-.profile-projects-btn:is(:hover, :focus-visible)::before{
-    --angle: 361deg;
 }
 
 .profile-resume-btn{
@@ -67,24 +42,5 @@
 .profile-resume-btn:hover{
     border: 1px solid var(--darker-orange-accent);
     background-color: var(--darker-orange-accent);
-    color: var(--white-accent);
-}
-
-.profile-resume-btn::before{
-    content: '';
-    position: absolute;
-    inset: -2px;
-    border-radius: 5px;
-    padding: 3px;
-    background-image: conic-gradient(var(--black-accent) var(--angle), transparent 0);
-    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-    -webkit-mask-composite: xor;
-    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-    mask-composite: exclude;
-    transition: --angle 0.8s var(--ease-out-expo);
-    pointer-events: none;
-}
-
-.profile-resume-btn:is(:hover, :focus-visible)::before{
-    --angle: 360deg;
+    color: var(--permanent-white-accent);
 }
