@@ -17,17 +17,21 @@
     font-weight: 500;
     letter-spacing: 0.08em;
     line-height: 1;
+    transition: background-color 0.5s var(--ease-out-expo), color 0.5s var(--ease-out-expo), border-color 0.5s var(--ease-out-expo);
 }
 
 .profile-projects-btn{
     border: 1px solid var(--darker-orange-accent);
     background-color: var(--darker-orange-accent);
     color: var(--permanent-white-accent);
-    position: relative;
-    transition: background-color 0.8s var(--ease-out-expo), color 0.8s var(--ease-out-expo), border-color 0.8s var(--ease-out-expo);
 }
 
-.profile-projects-btn:hover{
+.profile-projects-btn:focus-visible{
+    outline: 2px solid var(--darker-orange-accent);
+    outline-offset: 2px;
+}
+
+.profile-projects-btn:is(:hover, :focus-visible){
     border: 1px solid var(--black-accent);
     background-color: transparent;
     color: var(--primary-text-color);
@@ -35,12 +39,12 @@
 
 .profile-resume-btn{
     border: 1px solid var(--black-accent);
-    transition: background-color 0.8s var(--ease-out-expo), color 0.8s var(--ease-out-expo), border-color 0.8s var(--ease-out-expo);
-    position: relative;
+    background-color: transparent;
+    color: var(--primary-text-color);
 }
 
-.profile-resume-btn:hover{
-    border: 1px solid var(--darker-orange-accent);
-    background-color: var(--darker-orange-accent);
-    color: var(--permanent-white-accent);
+.profile-resume-btn:is(:hover, :focus-visible){
+    border-color: var(--darker-orange-accent);                                                                       
+    background-color: var(--darker-orange-accent);                                                                   
+    color: var(--permanent-white-accent);  
 }

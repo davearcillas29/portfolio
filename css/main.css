@@ -31,3 +31,21 @@ a{
 ul{
     list-style: none;
 }
+
+/*The media query for reduced motion should be placed at the end of the stylesheet */
+@media (prefers-reduced-motion: reduce){
+    html,
+    :root {
+    scroll-behavior: auto !important;
+    }
+
+    *,
+    *::before,
+    *::after{
+        animation-duration: 0.01ms !important;                                                                       
+        animation-delay: 0s !important;                                                                              
+        animation-iteration-count: 1 !important;                                                                     
+        transition-duration: 0.01ms !important;                                                                      
+        transition-delay: 0s !important;
+    }
+}
