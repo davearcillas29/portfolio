@@ -36,6 +36,11 @@
     pointer-events: none;
 }
 
+.theme:focus-visible{
+    outline: 2px solid var(--black-accent);
+    outline-offset: 4px;
+}
+
 .theme:is(:hover, :focus-visible)::before{
     --angle: 360deg;
 }

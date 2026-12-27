@@ -43,6 +43,11 @@
     color: var(--primary-text-color);
 }
 
+.profile-resume-btn:focus-visible{
+    outline: 2px solid var(--black-accent);
+    outline-offset: 2px;
+}
+
 .profile-resume-btn:is(:hover, :focus-visible){
     border-color: var(--darker-orange-accent);                                                                       
     background-color: var(--darker-orange-accent);                                                                   

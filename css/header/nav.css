@@ -10,6 +10,12 @@ nav ul a{
     padding-block: 8px;
 }
 
+nav ul a:focus-visible{
+    outline: 2px solid var(--orange-accent);
+    outline-offset: 4px;
+    border-radius: 5px;
+}
+
 nav ul a::before{
     content: '';
     position: absolute;

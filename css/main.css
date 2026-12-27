@@ -7,6 +7,8 @@
 @import '../css/profile/profile.css';
 @import '../css/profile/intro-identification.css';
 @import '../css/profile/profile-actions.css';
+@import '../css/skills/skills.css';
+@import '../css/skills/skills-header.css';
 
 *{
     box-sizing: border-box;
