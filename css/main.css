@@ -11,6 +11,10 @@
 @import '../css/skills/skills-header.css';
 @import '../css/skills/skills-body.css';
 @import '../css/skills/skills-content.css';
+@import '../css/projects/projects.css';
+@import '../css/projects/projects-container.css';
+@import '../css/projects/project-list.css';
+@import '../css/projects/preview-panel-container.css';
 
 *{
     box-sizing: border-box;

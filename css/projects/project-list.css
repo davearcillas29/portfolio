@@ -1,0 +1,32 @@
+.project-list{
+    display: flex;
+    flex-direction: column;
+}
+
+.project-list-btn{
+    width: 100%;
+    padding-inline: 0;
+    padding-block: clamp(1rem, 2vw, 1.5rem);
+    background: transparent;
+    gap: clamp(0.5rem, 2vw, 1.5rem);
+    border: none;
+    border-top: 1px solid var(--gray-accent);
+    justify-content: flex-start;
+    text-align: left;
+    font-family: var(--primary-font);
+}
+
+.project-list-btn:last-child{
+    border-bottom: 1px solid var(--gray-accent);
+}
+
+.project-number{
+    color: var(--orange-text);
+    text-align: left;
+}
+
+.project-name{
+    font-family: var(--tertiary-font);
+    font-weight: 900;
+    font-size: clamp(1rem, 2vw, 1.25rem);
+}
