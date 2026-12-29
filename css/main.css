@@ -9,6 +9,8 @@
 @import '../css/profile/profile-actions.css';
 @import '../css/skills/skills.css';
 @import '../css/skills/skills-header.css';
+@import '../css/skills/skills-body.css';
+@import '../css/skills/skills-content.css';
 
 *{
     box-sizing: border-box;
@@ -22,6 +24,7 @@ html, body{
     background-color: var(--primary-background);
     min-height: 100dvh;
     transition: background-color 0.8s var(--ease-out-expo), color  0.8s var(--ease-out-expo);
+    scroll-behavior: smooth;
 }
 
 a{

@@ -26,7 +26,7 @@
     <header>
         <span>Christian Dave Arcillas</span>
 
-            <nav aria-label="navigation section">
+            <nav aria-label="Primary">
                 <ul>
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#projects">Projects</a></li>
@@ -41,11 +41,11 @@
         </button>
     </header>
     <main>
-        <section class="profile">
+        <section class="profile" aria-labelledby="profile-heading">
             <figure class="pic-container">
                 <img 
                     class="grad-pic" 
-                    src="assets/graduation-pic.jpg" alt="A graduation picture of me sitting in front of a gray background, wearing a barong tagalog, and looking directly to the camera and smiling."
+                    src="assets/graduation-pic.jpg" alt="Christian Dave Arcillas wearing a barong Tagalog and smiling in front of a gray background."
                     width="350"
                     height="350"
                     fetchpriority="high"
@@ -54,7 +54,7 @@
 
             <div class="profile-content">
                 <div class="intro-identification">
-                    <h1>Christian Dave Arcillas</h1>
+                    <h1 id="profile-heading">Christian Dave Arcillas</h1>
                     <p class="seniority-level">Junior Full-Stack Developer</p>
                 </div>
 
@@ -63,17 +63,40 @@
                 <div class="profile-actions">
                     <a href="#projects" class="profile-projects-btn">projects</a>
 
-                    <a href="assets/Resume.pdf" class="profile-resume-btn" target="_blank" rel="noopener noreferrer" aria-label="Resume">résumé</a>
+                    <a href="assets/Resume.pdf" class="profile-resume-btn" target="_blank" rel="noopener noreferrer" aria-label="résumé (PDF, opens in a new tab)">résumé</a>
                 </div>
             </div>
         </section>
         <section class="skills" id="skills" aria-labelledby="skills-heading">
-            <div class="skills-header">
-                <p class="skills-label">Skills</p>
-                <h2 id="skills-heading" class="skills-heading">Practical Software and Automation</h2>
-                <p class="skills-summary">Junior full-stack developer building client-tailored web applications with AI integration and automation that cut down everyday manual work.</p>
+
+            <p class="skills-label">Skills</p>
+
+            <div class="skills-body">
+                <div class="skills-header">
+                    <h2 id="skills-heading" class="skills-heading">Practical Software and Automation</h2>
+                    <p class="skills-summary">Junior full-stack developer building client-tailored web applications with AI integration and automation that cut down everyday manual work.</p>
+                </div>
+
+                <ul class="skills-content">
+                    <li class="skill-row">
+                        <h3 class="stack-header">Frontend &amp; UI/UX</h3>
+                        <p class="stack-description">HTML, CSS, vanilla JavaScript, responsive layouts, accessible forms.</p>
+                    </li>
+                    <li class="skill-row">
+                        <h3 class="stack-header">Backend &amp; Databases</h3>
+                        <p class="stack-description">PHP, MySQL, REST APIs, CRUD operations, server-side validation.</p>
+                    </li>
+                    <li class="skill-row">
+                        <h3 class="stack-header">Automation &amp; AI</h3>
+                        <p class="stack-description">n8n workflows, Google Gemini API, Gmail API (OAuth2), webhooks.</p>
+                    </li>
+                </ul>
             </div>
-            <div class="skills-content">
+        </section>
+        <section class="projects" aria-labelledby="">
+            <p class="project-label">Projects</p>
+            <div class="projects-container">
+                
             </div>
         </section>
     </main>

@@ -1,0 +1,12 @@
+.skills-body{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+    align-items: start;
+    gap: clamp(1.5rem, 4vw, 3.5rem); 
+}
+
+@media (max-width: 900px){
+    .skills-body{
+        grid-template-columns: 1fr;
+    }
+}
