@@ -8,6 +8,7 @@
     --primary-background: #F4F3EF;
 
     /*accent colors*/
+    --light-gray-accent: #EAE8E1;
     --gray-accent: #6E6D68;
     --orange-accent: #D9381E;
     --darker-orange-accent: #C83219;
@@ -29,6 +30,7 @@ html.dark-theme{
     --primary-background: #232220;
 
     /*accent colors*/
+    --light-gray-accent: #2E2D2A;
     --gray-accent: #9A9993;
     --black-accent: #F4F3EF;
     --white-accent: #232220;

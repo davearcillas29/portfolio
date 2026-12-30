@@ -1,32 +1,116 @@
 .project-list{
     display: flex;
     flex-direction: column;
+    border-bottom: 1px solid var(--gray-accent);
 }
 
 .project-list-btn{
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    column-gap: clamp(1rem, 2.5vw, 2.5rem);
+    row-gap: 0.5rem;
+    align-items: center;
     width: 100%;
-    padding-inline: 0;
-    padding-block: clamp(1rem, 2vw, 1.5rem);
-    background: transparent;
-    gap: clamp(0.5rem, 2vw, 1.5rem);
-    border: none;
-    border-top: 1px solid var(--gray-accent);
-    justify-content: flex-start;
-    text-align: left;
+    padding-inline: clamp(0.75rem, 2vw, 1.25rem);   
+    padding-block: clamp(1rem, 2vw, 1.5rem);                                                                         
+    background: transparent;                                                                                         
+    color: inherit;                                                                                                  
+    cursor: pointer;                                                                                                 
+    border: none;                                                                                                    
+    border-top: 1px solid var(--gray-accent);                                                                        
+    text-align: left;                                                                                                
     font-family: var(--primary-font);
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
 }
 
-.project-list-btn:last-child{
-    border-bottom: 1px solid var(--gray-accent);
+.project-list-btn::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--light-gray-accent);
+    transform: scaleX(0);                                                                                            
+    transform-origin: left;                                                                                          
+    transition: transform 0.5s var(--ease-out-expo);                                                                 
+    z-index: -1;
+}
+
+.project-list-btn:is(:hover, :focus-visible)::before{
+    transform: scaleX(1);
+}
+
+.project-list-btn[aria-expanded="true"] + .content{
+    grid-template-rows: 1fr;
+    visibility: visible;
 }
 
 .project-number{
     color: var(--orange-text);
-    text-align: left;
+    grid-column: 1;
+    grid-row: 1;
 }
 
 .project-name{
     font-family: var(--tertiary-font);
-    font-weight: 900;
-    font-size: clamp(1rem, 2vw, 1.25rem);
+    font-weight: 700;
+    font-size: clamp(1.5rem, 3vw, 2.75rem);
+    grid-column: 2;
+    grid-row: 1;
+    transition: transform 0.5s var(--ease-out-expo); 
+}
+
+.project-list-btn:focus-visible{
+    outline: 2px solid var(--orange-accent);
+    outline-offset: 4px;
+}
+
+.project-list-btn:is(:hover, :focus-visible) .project-name{
+    transform: translateX(1rem);
+}
+
+.project-details{
+    display: flex;
+    align-items: center;
+    gap: clamp(0.75rem, 2vw, 1.75rem);
+    font-size: clamp(0.7rem, 1vw, 0.875rem);
+    white-space: nowrap;
+    grid-column: 3;
+    grid-row: 1;
+}
+
+.project-case-study-container{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.project-case-study, .project-case-study-arrow{
+    font-weight: 500;
+}
+
+.project-description{
+    grid-column: 2 / -1;                                       
+    grid-row: 2;                                                                                                     
+    max-width: 55ch;
+    color: var(--gray-accent);
+    font-family: var(--secondary-font);
+}
+
+.project-stack-date{
+    color: var(--gray-accent);
+}
+
+@media (max-width: 1024px){
+    .project-list-btn{
+        grid-template-columns: auto minmax(0, 1fr);
+    }
+
+    .project-details{
+        grid-column: 2/-1;
+        grid-row: 3;
+        flex-wrap: wrap;
+        white-space: normal;
+        row-gap: 0.35rem;
+    }
 }

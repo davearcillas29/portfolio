@@ -1,0 +1,13 @@
+.content{
+    display: grid;
+    grid-template-rows: 0fr;
+    visibility: hidden;
+    transition: grid-template-rows 0.4s var(--ease-out-expo),
+                visibility 0.4s;
+}
+
+.content-inner{
+    overflow: hidden;
+    min-height: 0;
+    padding-inline: clamp(0.75rem, 2vw, 1.25rem);;
+}
