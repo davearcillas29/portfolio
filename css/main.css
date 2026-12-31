@@ -16,6 +16,8 @@
 @import '../css/projects/project-list.css';
 @import '../css/projects/content.css';
 @import '../css/contact/contact.css';
+@import '../css/footer/copyright.css';
+@import '../css/footer/footer-contents.css';
 
 *{
     box-sizing: border-box;

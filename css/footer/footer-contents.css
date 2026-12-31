@@ -1,0 +1,39 @@
+.footer-contents{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--gray-accent);
+    padding-block: 1rem;
+    padding-inline: clamp(1rem, 4vw, 2.5rem);
+    text-transform: uppercase;
+}
+
+.footer-cta{
+    position: relative;
+    font-weight: 500;
+}
+
+.footer-cta:focus-visible{
+    outline: 2px solid var(--orange-accent);
+    outline-offset: 4px;
+}
+
+.footer-cta::before{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    bottom: -3px;
+    background-color: var(--orange-accent);
+    left: 0;
+    transition: width 0.5s var(--ease-out-expo);
+}
+
+.footer-cta:is(:hover, :focus-visible)::before{
+    width: 100%;
+}
+
+.copyright{
+    color: var(--gray-accent);
+}
