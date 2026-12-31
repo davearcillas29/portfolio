@@ -9,5 +9,89 @@
 .content-inner{
     overflow: hidden;
     min-height: 0;
-    padding-inline: clamp(0.75rem, 2vw, 1.25rem);;
+    padding-inline: clamp(0.75rem, 2vw, 1.25rem);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
 }
+
+.content-header{
+    color: var(--orange-text);
+    font-weight: 400;
+    text-transform: uppercase;
+    font-size: clamp(0.75rem, 1.5vw, 1rem);
+    letter-spacing: 0.1rem;
+    margin-top: 0;
+    margin-bottom: clamp(0.35rem, 0.8vw, 0.5rem);
+}
+
+.content-header:first-child{
+    margin-top: 0.25rem;
+}
+
+.content-details{
+    font-family: var(--secondary-font);
+    line-height: 1.5;
+    margin-inline: auto;
+    margin-bottom: clamp(1rem, 2vw, 1.5rem);
+    max-width: 60ch;
+}
+
+.content-cta{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+    gap: clamp(0.5rem, 1.5vw, 0.75rem);                                                                              
+    padding-bottom: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.content-cta-btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--black-accent);
+    padding: 0.5rem clamp(1rem, 2.5vw, 1.5rem);
+    transition: background-color 0.5s var(--ease-out-expo), color 0.5s var(--ease-out-expo), border-color 0.5s var(--ease-out-expo);
+}
+
+.content-cta-btn:focus-visible{
+    outline: 2px solid var(--darker-orange-accent);
+    outline-offset: 2px;
+}
+
+.content-cta-btn:is(:hover, :focus-visible){
+    background-color: var(--darker-orange-accent);
+    color: var(--permanent-white-accent);
+    border-color: var(--darker-orange-accent);
+}
+
+@media (max-width: 540px){
+    .content-cta-btn{                                                                                                
+        flex: 1 1 0;                                                                                                 
+        min-height: 2.75rem;                                                                
+    } 
+}
+
+.content-preview{
+    max-width: 56rem;
+    margin-block: clamp(1rem, 2vw, 1.5rem);
+    margin-inline: auto;
+}
+
+.content-preview-image{                                                                                              
+    width: 100%;                                                                                                     
+    height: auto;                                                                                                    
+    display: block;                                                                                                  
+    aspect-ratio: 16 / 10;                                                                                           
+    object-fit: cover;                                                                                               
+    border: 1px solid var(--darker-orange-accent);                                                                           
+    background-color: var(--light-gray-accent);                                                                      
+} 
+
+.content-preview-caption{                                                                                            
+    margin-top: 0.5rem;                                                                                              
+    font-size: clamp(0.75rem, 1vw, 0.875rem);                                                                        
+    color: var(--gray-accent);                                                                                       
+} 

@@ -14,8 +14,8 @@
 @import '../css/projects/projects.css';
 @import '../css/projects/projects-container.css';
 @import '../css/projects/project-list.css';
-@import '../css/projects/preview-panel.css';
 @import '../css/projects/content.css';
+@import '../css/contact/contact.css';
 
 *{
     box-sizing: border-box;

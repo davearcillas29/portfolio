@@ -1,11 +1,5 @@
 .projects-container{
     display: grid;
-    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    grid-template-columns: 1fr;
     gap: clamp(1.5rem, 4vw, 3.5rem); 
-}
-
-@media (max-width: 768px){
-    .projects-container{
-        grid-template-columns: 1fr;
-    }
 }

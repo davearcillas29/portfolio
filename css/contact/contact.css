@@ -1,0 +1,57 @@
+.contact{
+    max-width: 80rem;
+    margin-inline: auto;
+    padding: clamp(2rem, 5vw, 4rem) clamp(1rem, 4vw, 2.5rem);
+    scroll-margin-top: 2rem;
+}
+
+.contact-header{
+    width: 100%;
+    color: var(--orange-text);
+    text-transform: uppercase;
+    font-size: clamp(0.75rem, 1.5vw, 1rem);
+    letter-spacing: 0.1rem;
+    margin-bottom: clamp(0.75rem, 2vw, 1.25rem);
+    font-weight: 400;
+}
+
+.contact-statement{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-inline: clamp(0.75rem, 2vw, 1.25rem);
+    margin-block: 5rem;
+}
+
+.contact-email{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.content-email-btn{
+    font-size: clamp(1.5rem, 3vw, 2.75rem);
+    font-weight: 600;
+    background-color: transparent;
+    border: none;
+    color: var(--primary-text-color);
+    cursor: pointer;
+    transition: color 0.5s var(--ease-out-expo);
+}
+
+.content-email-btn:focus-visible{
+    outline: 2px solid var(--black-accent);
+    outline-offset: 4px;    
+}
+
+.content-email-btn:is(:hover, :focus-visible){
+    color: var(--orange-text);
+}
+
+.copy-status{
+    color: var(--orange-text);
+    margin-top: 0.5rem;
+}

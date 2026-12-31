@@ -13,6 +13,6 @@ export function caseStudy(){
                 });                                                                                                      
 
                 button.setAttribute('aria-expanded', String(!isOpen));                                                   
-            });                                                                                                          
-        });
-}
+        });                                                                                                          
+    });
+}   
