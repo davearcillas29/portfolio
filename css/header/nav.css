@@ -11,7 +11,7 @@ nav ul a{
 }
 
 nav ul a:focus-visible{
-    outline: 2px solid var(--orange-accent);
+    outline: 2px solid var(--orange-text);
     outline-offset: 4px;
     border-radius: 5px;
 }

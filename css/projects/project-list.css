@@ -61,8 +61,8 @@
 }
 
 .project-list-btn:focus-visible{
-    outline: 2px solid var(--orange-accent);
-    outline-offset: 4px;
+    outline: 2px solid var(--orange-text);
+    outline-offset: -4px;
 }
 
 .project-list-btn:is(:hover, :focus-visible) .project-name{
@@ -87,6 +87,15 @@
 
 .project-case-study, .project-case-study-arrow{
     font-weight: 500;
+}
+
+.project-case-study-arrow{
+    display: inline-block;
+    transition: transform 0.3s var(--ease-out-expo);
+}
+
+.project-list-btn[aria-expanded="true"] .project-case-study-arrow{
+    transform: rotate(90deg);
 }
 
 .project-description{

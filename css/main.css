@@ -16,7 +16,6 @@
 @import '../css/projects/project-list.css';
 @import '../css/projects/content.css';
 @import '../css/contact/contact.css';
-@import '../css/footer/copyright.css';
 @import '../css/footer/footer-contents.css';
 
 *{
@@ -43,6 +42,22 @@ a{
 ul{
     list-style: none;
 }
+
+.skip-link{                                                                                                          
+        position: fixed;                                                                                                 
+        top: -100%;                                                                                                      
+        left: 1rem;                                                                                                      
+        z-index: 100;                                                                                                    
+        padding: 0.75rem 1rem;                                                                                           
+        background-color: var(--black-accent);                                                                           
+        color: var(--white-accent);                                                                                      
+    }                                                                                                                    
+
+    .skip-link:focus{                                                                                                    
+        top: 1rem;      
+        outline: 2px solid var(--orange-text);                                                                           
+        outline-offset: 2px;
+    }
 
 /*The media query for reduced motion should be placed at the end of the stylesheet */
 @media (prefers-reduced-motion: reduce){

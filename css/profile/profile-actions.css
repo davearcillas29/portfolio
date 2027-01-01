@@ -27,7 +27,7 @@
 }
 
 .profile-projects-btn:focus-visible{
-    outline: 2px solid var(--darker-orange-accent);
+    outline: 2px solid var(--orange-text);
     outline-offset: 2px;
 }
 

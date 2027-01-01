@@ -12,11 +12,13 @@ export function themeToggle(){
         );
     };
 
-    applyTheme(localStorage.getItem('theme') === 'dark');
+    applyTheme(document.documentElement.classList.contains('dark-theme')); 
 
     darkThemeToggle.addEventListener('click', () => {
         const isDark = !document.documentElement.classList.contains('dark-theme');
         applyTheme(isDark);
-        localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        try{
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        } catch {}
     });
 }

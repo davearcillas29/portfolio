@@ -6,23 +6,35 @@
     <meta name="description" content="My portfolio that showcases my projects and details about me.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Christian Dave Arcillas - Portfolio">
-    <meta property="og:description" content="A virtual porfolio that showcases my projects and details about me.">
-    <meta property="og:url" content="https://christiandavearcillas.dev">
-    <meta property="og:image" content="https://christiandavearcillas.dev">
+    <meta property="og:description" content="A virtual portfolio that showcases my projects and details about me.">
+    <meta property="og:url" content="https://davearcillas29.github.io/portfolio/">
+    <meta property="og:image" content="https://davearcillas29.github.io/portfolio/assets/og-preview.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Christian Dave Arcillas - Portfolio">
+    <meta name="twitter:description" content="A virtual portfolio that showcases my projects and details about me.">
+    <meta name="twitter:image" content="https://davearcillas29.github.io/portfolio/assets/og-preview.png">
+    <link rel="canonical" href="https://davearcillas29.github.io/portfolio/">
     <title>Christian Dave Arcillas - Portfolio</title>
     <!--Script to prevent that white flash for users who prefers dark mode-->
     <script>
-        if(localStorage.getItem('theme') === 'dark'){
-            document.documentElement.classList.add('dark-theme');
-        }
+        try {                                                                                                            
+            const saved = localStorage.getItem('theme');                                                                 
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;                               
+            if (saved === 'dark' || (!saved && prefersDark)) {                                                           
+                document.documentElement.classList.add('dark-theme');                                                    
+            }                                                                                                            
+        }catch{}
     </script>
     <!--CSS Links-->
     <link rel="stylesheet" href="css/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/favicon.png" type="image/png">
 </head>
 <body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+
     <header>
         <span>Christian Dave Arcillas</span>
 
@@ -45,7 +57,7 @@
             <figure class="pic-container">
                 <img 
                     class="grad-pic" 
-                    src="assets/graduation-pic.jpg" alt="Christian Dave Arcillas wearing a barong Tagalog and smiling in front of a gray background."
+                    src="assets/graduation-pic.webp" alt="Christian Dave Arcillas wearing a barong Tagalog and smiling in front of a gray background."
                     width="350"
                     height="350"
                     fetchpriority="high"
@@ -98,7 +110,7 @@
 
             <div class="projects-container">
                 <div class="project-list">
-                    <button class="project-list-btn" type="button" aria-expanded="false">
+                    <button class="project-list-btn" type="button" aria-expanded="false" aria-controls="project-content-1">
                         <span class="project-number">01</span>
                         <span class="project-name">LegIT Docs</span>
                         <span class="project-details">
@@ -141,13 +153,13 @@
                             </p>
 
                             <div class="content-cta">
-                                <a href="#" class="content-cta-btn">Github</a>
-                                <a href="#" class="content-cta-btn">Live Demo</a>
+                                <a href="https://github.com/davearcillas29/Legal-Management-System-Tracker" class="content-cta-btn" target="_blank" rel="noopener noreferrer" aria-label="LegIT Docs GitHub repository (opens in a new tab)">GitHub</a>
+                                <!-- <a href="#" class="content-cta-btn" target="_blank" rel="noopener noreferrer">Live Demo</a> --><!-- Live demo is not yet available as of this moment -->
                             </div>
                         </div>
                     </div>
 
-                    <button class="project-list-btn" type="button" aria-expanded="false">
+                    <!-- <button class="project-list-btn" type="button" aria-expanded="false" aria-controls="project-content-2">
                         <span class="project-number">02</span>
                         <span class="project-name">TBA</span>
                         <span class="project-details">
@@ -171,13 +183,13 @@
                             <p class="content-details">To be added</p>
 
                             <div class="content-cta">
-                                <a href="#" class="content-cta-btn">Github</a>
-                                <a href="#" class="content-cta-btn">Live Demo</a>
+                                <a href="#" class="content-cta-btn" target="_blank" rel="noopener noreferrer">Github</a>
+                                <a href="#" class="content-cta-btn" target="_blank" rel="noopener noreferrer">Live Demo</a>
                             </div>
                         </div>
                     </div>
 
-                    <button class="project-list-btn" type="button" aria-expanded="false">
+                    <button class="project-list-btn" type="button" aria-expanded="false" aria-controls="project-content-3">
                         <span class="project-number">03</span>
                         <span class="project-name">TBA</span>
                         <span class="project-details">
@@ -201,11 +213,11 @@
                             <p class="content-details">To be Added</p>
 
                             <div class="content-cta">
-                                <a href="#" class="content-cta-btn">Github</a>
-                                <a href="#" class="content-cta-btn">Live Demo</a>
+                                <a href="#" class="content-cta-btn" target="_blank" rel="noopener noreferrer">Github</a>
+                                <a href="#" class="content-cta-btn" target="_blank" rel="noopener noreferrer">Live Demo</a>
                             </div>
                         </div>
-                    </div>
+                    </div> -->
                 </div>
             </div>
         </section>
@@ -217,16 +229,17 @@
             </p>
 
             <div class="contact-email">
-                <button type="button" class="content-email-btn" data-copy="daveearcillas@gmail.com" aria-label="copy email address daveearcillas@gmail.com">
+                <button type="button" class="contact-email-btn" title="Click to copy my email address" data-copy="daveearcillas@gmail.com" aria-label="copy email address daveearcillas@gmail.com">
                     daveearcillas@gmail.com
                 </button>
+                <span class="copy-hint">Click to copy</span>
                 <span class="copy-status" aria-live="polite"></span>
             </div>
 
             <div class="contact-external-links-container">
-                <a href="https://github.com/davearcillas29" class="contact-external-links" target="_blank" rel="noopener noreferrer" aria-label="Github (opens in a new tab)">GitHub</a>
+                <a href="https://github.com/davearcillas29" class="contact-external-links" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)">GitHub</a>
 
-                <a href="https://www.linkedin.com/in/christian-dave-arcillas-4377533b5" class="contact-external-links" target="_blank" rel="noopener noreferrer" aria-label="Linked In (opens in a new tab)">LinkedIn</a>
+                <a href="https://www.linkedin.com/in/christian-dave-arcillas-4377533b5" class="contact-external-links" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">LinkedIn</a>
 
                 <a href="assets/Resume.pdf" class="contact-external-links" target="_blank" rel="noopener noreferrer" aria-label="résumé (PDF, opens in a new tab)">résumé</a>
             </div>
@@ -236,7 +249,7 @@
         <div class="footer-contents">
             <a href="#main" class="footer-cta">Back To Top</a>
 
-            <p class="copyright">&copy; 2026 Christian Dave A. Arcillas</p>
+            <p class="copyright">&copy; 2027 Christian Dave A. Arcillas</p>
         </div>
     </footer>
     <script src="js/main.js" type="module"></script>

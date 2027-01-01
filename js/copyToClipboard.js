@@ -1,13 +1,12 @@
 export function copyEmail(){
-    const buttons = document.querySelectorAll('.content-email-btn');
+    const buttons = document.querySelectorAll('.contact-email-btn');
     if (!buttons.length){
         return;
     }
 
-    const timers = new WeakMap();
-
     buttons.forEach((button) => {
-        let timer = null;
+        let hidetimer = null;
+        let cleartimer = null;
 
         button.addEventListener('click', () => {
             const email = button.dataset.copy || button.textContent.trim();
@@ -18,11 +17,20 @@ export function copyEmail(){
                     return;
                 }
 
+                clearTimeout(hidetimer);
+                clearTimeout(cleartimer);
+
                 status.textContent = message;
-                clearTimeout(timer);
-                timer = setTimeout(() => {
-                    status.textContent = '';
-                }, 1500);
+                status.classList.remove('is-visible');
+                void status.offsetWidth; 
+                status.classList.add('is-visible');
+
+                hidetimer = setTimeout(() => {
+                    status.classList.remove('is-visible');
+                    cleartimer = setTimeout(() => {
+                        status.textContent = '';
+                    }, 300);
+                }, 2500);
             };
 
             if (navigator.clipboard && window.isSecureContext) {
@@ -35,4 +43,23 @@ export function copyEmail(){
             }
         });
     });
+}
+
+function copyFallback(text) {
+    const input = document.createElement('input');
+    input.value = text;
+    input.setAttribute('readonly', '');
+    input.style.position = 'fixed';
+    input.style.left = '-9999px';
+    document.body.appendChild(input);
+
+    try{
+        input.select();
+        input.setSelectionRange(0, text.length);
+        return document.execCommand('copy');
+    }catch{
+        return false;
+    }finally{
+        input.remove();
+    }
 }

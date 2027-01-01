@@ -2,6 +2,13 @@
     max-width: 80rem;
     margin-inline: auto;
     padding: clamp(2rem, 5vw, 4rem) clamp(1rem, 4vw, 2.5rem);
+    scroll-margin-top: 5rem;
+}
+
+@media (max-width: 768px){
+    .contact{
+        scroll-margin-top: 6.5rem;
+    }
 }
 
 .contact-header{
@@ -20,7 +27,11 @@
     align-items: center;
     text-align: center;
     padding-inline: clamp(0.75rem, 2vw, 1.25rem);
-    margin-block: 5rem;
+    margin-block: clamp(2rem, 5vw, 4rem);
+    max-width: 65ch;
+    margin-inline: auto;
+    line-height: 1.7;
+    font-family: var(--secondary-font);
 }
 
 .contact-email{
@@ -29,12 +40,16 @@
     justify-content: center;
     align-items: center;
     width: 100%;
-    margin-block: 5rem;
+    margin-block: clamp(2rem, 5vw, 4rem);
 }
 
-.content-email-btn{
-    font-size: clamp(1.5rem, 3vw, 2.75rem);
+.contact-email-btn{
+    font-family: inherit;
+    font-size: clamp(0.95rem, 3.5vw, 2.75rem);
     font-weight: 600;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    text-align: center;
     background-color: transparent;
     border: none;
     color: var(--primary-text-color);
@@ -42,34 +57,49 @@
     transition: color 0.5s var(--ease-out-expo);
 }
 
-.content-email-btn:focus-visible{
+.contact-email-btn:focus-visible{
     outline: 2px solid var(--black-accent);
     outline-offset: 4px;    
 }
 
-.content-email-btn:is(:hover, :focus-visible){
+.contact-email-btn:is(:hover, :focus-visible){
     color: var(--orange-text);
 }
 
 .copy-status{
     color: var(--orange-text);
     margin-top: 0.5rem;
+    min-height: 1.5rem;
+    opacity: 0;
+    transform: translateY(4px);
+    transition: opacity 0.3s var(--ease-out-expo), transform 0.3s var(--ease-out-expo);
+}
+
+.copy-status.is-visible{
+    opacity: 1;
+    transform: translateY(0);
 }
 
 .contact-external-links-container{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: clamp(0.5rem, 1.5vw, 0.75rem);
 }
 
 .contact-external-links{
     border: 1px solid var(--black-accent);
     padding: 0.5rem clamp(1rem, 2.5vw, 1.5rem);
     transition: background-color 0.5s var(--ease-out-expo), color 0.5s var(--ease-out-expo), border-color 0.5s var(--ease-out-expo);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
 }
 
 .contact-external-links:focus-visible{
-    outline: 2px solid var(--darker-orange-accent);
+    outline: 2px solid var(--orange-text);
     outline-offset: 2px;
 }
 
@@ -84,4 +114,10 @@
         flex: 1 1 0;                                                                                                 
         min-height: 2.75rem;                                                                
     } 
+}
+
+.copy-hint{
+    font-size: clamp(0.75rem, 1vw, 0.875rem);
+    color: var(--gray-accent);
+    margin-top: 0.35rem;
 }
